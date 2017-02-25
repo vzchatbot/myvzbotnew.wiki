@@ -1,4 +1,11 @@
+http://aihelpwebsite.com/Blog/EntryId/16/Calling-The-Microsoft-Bot-Framework-Using-The-Direct-Line-API
+http://aihelpwebsite.com/Blog/EntryId/16/Calling-The-Microsoft-Bot-Framework-Using-The-Direct-Line-API
+http://aihelpwebsite.com/Blog/EntryId/16/Calling-The-Microsoft-Bot-Framework-Using-The-Direct-Line-API
+
 https://github.com/Microsoft/BotBuilder/issues/2337
+https://github.com/Microsoft/BotFramework-WebChat
+https://www.nuget.org/packages/Microsoft.Bot.Connector.DirectLine/
+https://www.nuget.org/packages/Microsoft.Bot.Connector.DirectLine/
 https://github.com/Microsoft/BotFramework-WebChat
 https://github.com/Microsoft/BotFramework-WebChat
 https://github.com/Microsoft/BotFramework-WebChat
